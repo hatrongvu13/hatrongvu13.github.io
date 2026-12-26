@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Thiệp cưới Hà Trọng Vũ &amp; Nguyễn Thị Mỹ Vân</title>
+  <meta name="description" content="Trân trọng báo tin Lễ Thành Hôn của Hà Trọng Vũ và Nguyễn Thị Mỹ Vân. Chạm để mở thiệp.">
+  <meta name="theme-color" content="#0a0805">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Thiệp cưới Vũ &amp; Vân">
+  <meta property="og:description" content="Trân trọng kính mời quý khách đến dự Lễ Thành Hôn. Chạm để mở thiệp 3D.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/playfair-display-latin-600-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">{ "imports": { "three": "./js/vendor/three.module.min.js" } }</script>
+  <link rel="modulepreload" href="js/vendor/three.module.min.js">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <canvas id="rain" aria-hidden="true"></canvas>
+
+  <header class="hero" id="hero">
+    <div class="hero-stage">
+      <canvas id="stage" tabindex="0" role="img" aria-label="Thiệp cưới 3D màu vàng kim. Nhấn Enter hoặc chạm vào thiệp để mở."></canvas>
+    </div>
+    <p class="loading" aria-hidden="true">đang biên dịch thiệp<span>...</span></p>
+    <div class="flat-card" aria-hidden="true">
+      <p class="flat-names gold-text" id="flat-names"></p>
+      <p class="flat-date" id="flat-date"></p>
+    </div>
+    <h1 class="sr-only">Thiệp báo hỷ Lễ Thành Hôn</h1>
+    <p class="hud hud-top"><span class="prompt">~/thiep-hong $</span> <span id="hud-cmd"></span><span class="caret" aria-hidden="true"></span></p>
+    <div class="hud hud-bottom">
+      <button class="btn" id="btn-open" type="button" aria-pressed="false">Mở thiệp</button>
+      <a class="btn ghost" href="#loi-moi">Xem chi tiết</a>
+    </div>
+    <noscript><p class="hud hud-top">Trang này cần JavaScript để hiển thị thiệp 3D.</p></noscript>
+  </header>
+
+  <main>
+    <section class="sec" id="loi-moi" aria-labelledby="t-loi-moi">
+      <p class="eyebrow">// trân trọng báo tin</p>
+      <h2 id="t-loi-moi" class="serif">Lễ Thành Hôn</h2>
+      <p class="lead">Kính mời <b class="gold-text" id="greet-guest"></b> đến dự lễ thành hôn của con chúng tôi</p>
+      <p class="names serif gold-text" id="greet-names"></p>
+      <p class="when"><time id="when-time"><span id="greet-date"></span></time></p>
+      <p class="mute" id="greet-lunar"></p>
+    </section>
+
+    <section class="sec" aria-labelledby="t-hai-ho">
+      <p class="eyebrow">// hai họ</p>
+      <h2 id="t-hai-ho" class="serif">Gia đình hai bên</h2>
+      <div class="families">
+        <article class="fam">
+          <h3 class="mono-h">NHÀ TRAI</h3>
+          <p class="serif fam-name" id="fa-g"></p>
+          <p class="serif fam-name" id="mo-g"></p>
+          <p class="mute" id="ad-g"></p>
+          <p class="role">Chú rể · <b id="ch-g"></b></p>
+        </article>
+        <article class="fam">
+          <h3 class="mono-h">NHÀ GÁI</h3>
+          <p class="serif fam-name" id="fa-b"></p>
+          <p class="serif fam-name" id="mo-b"></p>
+          <p class="mute" id="ad-b"></p>
+          <p class="role">Cô dâu · <b id="ch-b"></b></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="t-dem">
+      <p class="eyebrow">// đếm ngược</p>
+      <h2 id="t-dem" class="serif">Còn bao lâu nữa</h2>
+      <div class="count" role="timer" aria-label="Thời gian còn lại đến ngày cưới">
+        <div><b id="cd-d">0</b><span>ngày</span></div>
+        <div><b id="cd-h">00</b><span>giờ</span></div>
+        <div><b id="cd-m">00</b><span>phút</span></div>
+        <div><b id="cd-s">00</b><span>giây</span></div>
+      </div>
+      <p class="mute" id="cd-note"></p>
+    </section>
+
+    <section class="sec" id="chi-tiet" aria-labelledby="t-ct">
+      <p class="eyebrow">// chi tiết</p>
+      <h2 id="t-ct" class="serif">Thời gian và địa điểm</h2>
+      <div class="cols">
+        <figure class="win">
+          <figcaption class="tab">le-thanh-hon.json</figcaption>
+          <pre id="code" tabindex="0" aria-label="Thông tin buổi lễ"></pre>
+        </figure>
+        <div class="stack">
+          <div>
+            <h3 class="mono-h">$ git log --schedule</h3>
+            <ul class="log" id="log"></ul>
+          </div>
+          <div class="venue">
+            <p class="serif venue-name gold-text" id="venue-name"></p>
+            <p id="venue-addr"></p>
+            <a class="btn" id="map-link" href="#" target="_blank" rel="noopener">Chỉ đường trên Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="xac-nhan" aria-labelledby="t-rsvp">
+      <p class="eyebrow">// xác nhận</p>
+      <h2 id="t-rsvp" class="serif">Quý khách sẽ đến chứ?</h2>
+      <p class="lead">Xin báo giúp gia đình trước ngày <b id="rsvp-deadline"></b> để chuẩn bị chu đáo.</p>
+      <form id="rsvp" class="form" novalidate>
+        <label for="f-name">Họ và tên</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" maxlength="60" placeholder="Nguyễn Văn A">
+
+        <fieldset>
+          <legend>Tham dự</legend>
+          <label class="radio"><input type="radio" name="attend" value="yes" checked> Có, tôi sẽ đến</label>
+          <label class="radio"><input type="radio" name="attend" value="no"> Rất tiếc, tôi không đến được</label>
+        </fieldset>
+
+        <label for="f-guests">Số người đi cùng (tính cả bạn)</label>
+        <select id="f-guests" name="guests">
+          <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option>
+        </select>
+
+        <label for="f-note">Lời chúc cho cô dâu chú rể</label>
+        <textarea id="f-note" name="note" rows="3" maxlength="300" placeholder="Chúc hai bạn trăm năm hạnh phúc!"></textarea>
+
+        <div class="actions">
+          <button class="btn" type="submit">Soạn email xác nhận</button>
+          <button class="btn ghost" type="button" id="btn-copy">Sao chép lời nhắn</button>
+          <span id="rsvp-extra" class="extra"></span>
+        </div>
+        <p class="status" id="rsvp-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="serif closing" id="closing"></p>
+    <p class="gold-text hashtag" id="hashtag"></p>
+    <p class="mute">// dựng bằng HTML, three.js và một chút tình yêu</p>
+  </footer>
+</body>
+</html>

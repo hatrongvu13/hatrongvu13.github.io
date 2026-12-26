@@ -1,10 +1,10 @@
 {
   "settings": {
     "defaultLanguage": "vi",
-    "siteTitle": "Hà Trọng Vũ | Senior Java Backend Developer",
+    "siteTitle": "Hà Trọng Vũ | Java Backend Developer → AI Engineer",
     "siteDescription": {
-      "vi": "Portfolio Java Backend Developer, thiết kế hệ thống, xử lý tài liệu, computer vision và chia sẻ kiến thức.",
-      "en": "Java Backend Developer portfolio covering system design, document processing, computer vision, and knowledge sharing."
+      "vi": "Portfolio Java Backend Developer, đang chuyển hướng thành kỹ sư phần mềm tích hợp AI và kỹ sư AI.",
+      "en": "Java Backend Developer portfolio, growing into an AI-integrated software engineer and AI engineer."
     },
     "siteUrl": "https://hatrongvu13.github.io/",
     "cv": {
@@ -55,12 +55,12 @@
       "en": "Senior Java Backend Developer"
     },
     "tagline": {
-      "vi": "Xây dựng hệ thống Java ổn định, dễ mở rộng và bám sát nghiệp vụ.",
-      "en": "Building reliable and scalable Java systems aligned with business requirements."
+      "vi": "Java backend trong nghiệp vụ ngân hàng. Đang học để đưa AI vào phần mềm.",
+      "en": "Java backend in banking. Learning to bring AI into software."
     },
     "summary": {
-      "vi": "Backend Developer tập trung vào Java, Spring Boot, tích hợp hệ thống, workflow, xử lý tài liệu và các ứng dụng computer vision có khả năng triển khai thực tế.",
-      "en": "Backend developer focused on Java, Spring Boot, system integration, workflows, document processing, and practical computer vision applications."
+      "vi": "Backend developer 6+ năm với Java và Spring Boot, làm nghiệp vụ tín dụng ngân hàng, tích hợp hệ thống, xử lý tài liệu và computer vision. Từ năm 2027, mục tiêu là trở thành kỹ sư phần mềm có AI hỗ trợ: dùng AI để thiết kế, viết, kiểm thử và vận hành tốt hơn, rồi đi tiếp thành kỹ sư AI.",
+      "en": "Backend developer with 6+ years in Java and Spring Boot, working on bank lending, system integration, document processing and computer vision. From 2027 the goal is to become an AI-assisted software engineer: using AI to design, write, test and operate better, then move on to AI engineer."
     },
     "email": "hatrongvu13@gmail.com",
     "phone": "+84943561685",
@@ -72,7 +72,11 @@
     "linkedin": "https://www.linkedin.com/in/iamhatrongvu",
     "youtube": "https://www.youtube.com/@hatrongvu2000",
     "facebook": "https://www.facebook.com/iamhatrongvu",
-    "tiktok": "https://www.tiktok.com/@iamhatrongvu"
+    "tiktok": "https://www.tiktok.com/@iamhatrongvu",
+    "longTermGoal": {
+      "vi": "Từ lập trình viên Java thành kỹ sư phần mềm có AI hỗ trợ, rồi kỹ sư AI",
+      "en": "From Java developer to AI-assisted software engineer, then AI engineer"
+    }
   },
   "social": {
     "github": "https://github.com/hatrongvu13",
@@ -105,6 +109,17 @@
     }
   ],
   "skills": [
+    {
+      "group": "AI (đang học · learning)",
+      "items": [
+        "AI coding assistants",
+        "LLM API",
+        "Prompt Engineering",
+        "RAG",
+        "Spring AI",
+        "Python"
+      ]
+    },
     {
       "group": "Backend",
       "items": [
@@ -426,136 +441,6 @@
       "branch": "main"
     },
     {
-      "id": "spring-graphql-query-hub",
-      "category": "demo",
-      "visibility": "public",
-      "name": "Spring GraphQL Query Hub",
-      "repo": "spring-graphql-query-hub",
-      "type": {
-        "vi": "Kỹ thuật API",
-        "en": "API Engineering"
-      },
-      "status": "active",
-      "description": {
-        "vi": "GraphQL API với query, mutation, resolver, phân trang, validation, DataLoader chống N+1 và kiểm soát truy cập dữ liệu.",
-        "en": "A GraphQL API with queries, mutations, resolvers, pagination, validation, DataLoader against N+1, and data access control."
-      },
-      "metrics": [
-        {
-          "value": "0 N+1",
-          "label": {
-            "vi": "DataLoader chống N+1",
-            "en": "DataLoader batching"
-          }
-        },
-        {
-          "value": "cursor",
-          "label": {
-            "vi": "phân trang + validation",
-            "en": "pagination + validation"
-          }
-        },
-        {
-          "value": "field-auth",
-          "label": {
-            "vi": "kiểm soát truy cập dữ liệu",
-            "en": "field-level access control"
-          }
-        }
-      ],
-      "tech": [
-        "Spring Boot",
-        "Spring for GraphQL",
-        "GraphQL",
-        "JPA",
-        "PostgreSQL"
-      ],
-      "buildingBlocks": [
-        "Schema",
-        "Query Resolver",
-        "Mutation Resolver",
-        "DataLoader",
-        "Access Guard"
-      ],
-      "architecturePatterns": [
-        "Schema-First",
-        "Batch Loading",
-        "Field-Level Auth"
-      ],
-      "source": "https://github.com/hatrongvu13/spring-graphql-query-hub",
-      "docs": "https://github.com/hatrongvu13/spring-graphql-query-hub#readme",
-      "demo": "",
-      "lastCommit": "add createAt mapping",
-      "lastCommitDate": "2026-09-22",
-      "commitCount": 3,
-      "branch": "main"
-    },
-    {
-      "id": "spring-fetcher-pipeline",
-      "category": "demo",
-      "visibility": "public",
-      "name": "Spring Fetcher Pipeline",
-      "repo": "spring-fetcher-pipeline",
-      "type": {
-        "vi": "Mẫu tích hợp",
-        "en": "Integration Pattern"
-      },
-      "status": "active",
-      "description": {
-        "vi": "Pipeline lấy dữ liệu đa nguồn với fetcher đồng bộ/bất đồng bộ, timeout, retry, tổng hợp kết quả và cô lập lỗi từng nguồn.",
-        "en": "A multi-source data pipeline with sync/async fetchers, timeouts, retries, result aggregation, and per-source failure isolation."
-      },
-      "metrics": [
-        {
-          "value": "async",
-          "label": {
-            "vi": "fetcher đồng bộ/bất đồng bộ",
-            "en": "sync/async fetchers"
-          }
-        },
-        {
-          "value": "retry+timeout",
-          "label": {
-            "vi": "cô lập lỗi từng nguồn",
-            "en": "per-source fault isolation"
-          }
-        },
-        {
-          "value": "Strategy",
-          "label": {
-            "vi": "Factory + tổng hợp kết quả",
-            "en": "Factory + result aggregation"
-          }
-        }
-      ],
-      "tech": [
-        "Java 17",
-        "Spring Boot",
-        "CompletableFuture",
-        "Strategy",
-        "Factory"
-      ],
-      "buildingBlocks": [
-        "Fetcher Registry",
-        "Async Fetcher",
-        "Aggregator",
-        "Timeout Guard",
-        "Retry Decorator"
-      ],
-      "architecturePatterns": [
-        "Scatter-Gather",
-        "Bulkhead",
-        "Failure Isolation"
-      ],
-      "source": "https://github.com/hatrongvu13/spring-fetcher-pipeline",
-      "docs": "https://github.com/hatrongvu13/spring-fetcher-pipeline#readme",
-      "demo": "",
-      "lastCommit": "update source code",
-      "lastCommitDate": "2026-09-24",
-      "commitCount": 5,
-      "branch": "main"
-    },
-    {
       "id": "java-engineering-patterns",
       "category": "demo",
       "visibility": "public",
@@ -622,76 +507,6 @@
       "lastCommitDate": "2026-09-17",
       "commitCount": 22,
       "branch": "main"
-    },
-    {
-      "id": "spring-distributed-workflow-lab",
-      "category": "demo",
-      "visibility": "planned",
-      "name": "Spring Distributed Workflow Lab",
-      "repo": "spring-distributed-workflow-lab",
-      "type": {
-        "vi": "Saga phân tán · Orchestration",
-        "en": "Distributed Saga · Orchestration"
-      },
-      "status": "planned",
-      "description": {
-        "vi": "Monorepo workflow phân tán qua RabbitMQ: orchestrated saga kết hợp process manager, idempotent consumer, transactional state machine, deadline/retry, compensation/rollback và DLQ.",
-        "en": "A distributed-workflow monorepo over RabbitMQ: an orchestrated saga combining a process manager, idempotent consumers, a transactional state machine, deadline/retry, compensation/rollback and a DLQ."
-      },
-      "metrics": [
-        {
-          "value": "saga",
-          "label": {
-            "vi": "orchestrated + process manager",
-            "en": "orchestrated + process manager"
-          }
-        },
-        {
-          "value": "idempotent",
-          "label": {
-            "vi": "state machine giao dịch, DLQ",
-            "en": "transactional state machine, DLQ"
-          }
-        },
-        {
-          "value": "compensation",
-          "label": {
-            "vi": "deadline/retry + rollback",
-            "en": "deadline/retry + rollback"
-          }
-        }
-      ],
-      "tech": [
-        "Java 17",
-        "Spring Boot",
-        "RabbitMQ",
-        "Saga",
-        "Docker"
-      ],
-      "buildingBlocks": [
-        "request-api",
-        "workflow-orchestrator",
-        "worker-service",
-        "target-service",
-        "workflow-contracts"
-      ],
-      "architecturePatterns": [
-        "Orchestrated Saga",
-        "Process Manager",
-        "Idempotent Consumer",
-        "Compensation / DLQ"
-      ],
-      "source": "",
-      "docs": "",
-      "demo": "",
-      "branch": "",
-      "lastCommit": "",
-      "lastCommitDate": "",
-      "repoSuggestion": "spring-distributed-workflow-lab",
-      "plannedNote": {
-        "vi": "Đang hoàn thiện — sẽ đẩy mã nguồn lên GitHub.",
-        "en": "In progress — source will be pushed to GitHub."
-      }
     },
     {
       "id": "spring-mqtt-sensor-ingestion",
@@ -908,24 +723,24 @@
       },
       "metrics": [
         {
-          "value": "~70%",
+          "value": "Java",
           "label": {
-            "vi": "giảm thời gian duyệt hồ sơ",
-            "en": "faster application approval"
+            "vi": "backend duyệt và giải ngân",
+            "en": "approval and disbursement backend"
           }
         },
         {
-          "value": "24/7",
+          "value": "Rule",
           "label": {
-            "vi": "giải ngân tự động theo rule",
-            "en": "rule-based auto disbursement"
+            "vi": "xử lý theo bộ quy tắc",
+            "en": "rule-based processing"
           }
         },
         {
-          "value": "p95 < 500ms",
+          "value": "Oracle",
           "label": {
-            "vi": "độ trễ API quyết định",
-            "en": "decision API latency"
+            "vi": "SQL và procedure nghiệp vụ tín dụng",
+            "en": "SQL and credit-domain procedures"
           }
         }
       ],
@@ -966,27 +781,24 @@
       },
       "metrics": [
         {
-          "value": "~50%",
+          "value": "SME · LC",
           "label": {
-            "vi": "rút ngắn thủ tục phê duyệt",
-            "en": "shorter approval procedure"
+            "vi": "phê duyệt doanh nghiệp và thư tín dụng",
+            "en": "SME and letter-of-credit approval"
           }
         },
         {
-          "value": "100%",
+          "value": "Field",
           "label": {
-            "vi": "xác minh thực địa có định vị",
-            "en": "geolocated field verification"
+            "vi": "tích hợp xác minh thực địa",
+            "en": "field-verification integration"
           }
         },
         {
-          "value": {
-            "vi": "↓ rủi ro",
-            "en": "↓ risk"
-          },
+          "value": "Device",
           "label": {
-            "vi": "giảm tiêu cực nhờ thiết bị định danh",
-            "en": "fraud reduced via device identity"
+            "vi": "thiết bị có định danh và định vị",
+            "en": "identified, geolocated devices"
           }
         }
       ],
@@ -1027,30 +839,24 @@
       },
       "metrics": [
         {
-          "value": "~80%",
+          "value": "Rule",
           "label": {
-            "vi": "hồ sơ xử lý tự động (STP)",
-            "en": "applications straight-through"
+            "vi": "tự động hoá theo bộ quy tắc",
+            "en": "rule-based automation"
           }
         },
         {
-          "value": {
-            "vi": "giây",
-            "en": "seconds"
-          },
+          "value": "STP",
           "label": {
-            "vi": "thời gian ra quyết định",
-            "en": "decision time"
+            "vi": "xử lý thẳng cho hồ sơ đủ điều kiện",
+            "en": "straight-through for eligible cases"
           }
         },
         {
-          "value": {
-            "vi": "↓ thủ công",
-            "en": "↓ manual"
-          },
+          "value": "Human",
           "label": {
-            "vi": "chỉ can thiệp ở điểm cần thiết",
-            "en": "human-in-the-loop only where needed"
+            "vi": "con người quyết định ca khó",
+            "en": "humans decide the hard cases"
           }
         }
       ],
@@ -1197,120 +1003,6 @@
       "privateNote": {
         "vi": "Dự án doanh nghiệp (CMC Global) — chỉ công khai tên, công nghệ, nghiệp vụ tổng quan.",
         "en": "Enterprise project (CMC Global) — only name, stack and high-level domain shared."
-      }
-    },
-    {
-      "id": "ati-banking-simulation",
-      "category": "company",
-      "visibility": "private",
-      "name": "Banking Simulation & Mini Apps (ATI JSC)",
-      "employer": "ATI JSC",
-      "type": {
-        "vi": "Mô phỏng nghiệp vụ ngân hàng",
-        "en": "Banking Business Simulation"
-      },
-      "status": "archived",
-      "description": {
-        "vi": "Các mini web app liên kết với ứng dụng ngân hàng và phần mềm mô phỏng nghiệp vụ ngân hàng hỗ trợ sinh viên chuyên ngành ngân hàng học tập; vận dụng SQL/NoSQL và DevOps (Docker, K8s, Jenkins, GitLab).",
-        "en": "Mini web apps integrated with banking apps and a banking-simulation platform for finance students; applied SQL/NoSQL and DevOps (Docker, K8s, Jenkins, GitLab)."
-      },
-      "metrics": [
-        {
-          "value": {
-            "vi": "nhiều app",
-            "en": "multiple apps"
-          },
-          "label": {
-            "vi": "mini web app nghiệp vụ ngân hàng",
-            "en": "banking mini web apps"
-          }
-        },
-        {
-          "value": "CI/CD",
-          "label": {
-            "vi": "Docker · K8s · Jenkins · GitLab",
-            "en": "Docker · K8s · Jenkins · GitLab"
-          }
-        },
-        {
-          "value": "SQL+NoSQL",
-          "label": {
-            "vi": "vận dụng linh hoạt theo dự án",
-            "en": "polyglot persistence per project"
-          }
-        }
-      ],
-      "tech": [
-        "Java",
-        "Spring Boot",
-        "SQL/NoSQL",
-        "Docker",
-        "Kubernetes"
-      ],
-      "architecturePatterns": [
-        "Web MVC",
-        "Simulation Engine",
-        "CI/CD"
-      ],
-      "source": "",
-      "docs": "",
-      "demo": "",
-      "privateNote": {
-        "vi": "Dự án doanh nghiệp (ATI JSC) — chỉ công khai tên, công nghệ, nghiệp vụ tổng quan.",
-        "en": "Enterprise project (ATI JSC) — only name, stack and high-level domain shared."
-      }
-    },
-    {
-      "id": "tdt-internal-social",
-      "category": "company",
-      "visibility": "private",
-      "name": "Internal Social Network (TDT JSC)",
-      "employer": "TDT JSC",
-      "type": {
-        "vi": "Mạng xã hội nội bộ",
-        "en": "Internal Social Network"
-      },
-      "status": "archived",
-      "description": {
-        "vi": "Dự án thực tập: mạng xã hội nội bộ trên Spring Web MVC và cơ sở dữ liệu — nơi làm quen Spring Framework và mô hình MVC.",
-        "en": "Internship project: an internal social network on Spring Web MVC and a database — where I learned Spring Framework and the MVC model."
-      },
-      "metrics": [
-        {
-          "value": {
-            "vi": "8+ tháng",
-            "en": "8+ months"
-          },
-          "label": {
-            "vi": "thực tập dài nhất, nền tảng Spring",
-            "en": "longest internship, Spring foundation"
-          }
-        },
-        {
-          "value": "full CRUD",
-          "label": {
-            "vi": "MVC · session auth · CSDL",
-            "en": "MVC · session auth · database"
-          }
-        }
-      ],
-      "tech": [
-        "Java",
-        "Spring MVC",
-        "SQL",
-        "JSP/Thymeleaf"
-      ],
-      "architecturePatterns": [
-        "MVC",
-        "CRUD",
-        "Session Auth"
-      ],
-      "source": "",
-      "docs": "",
-      "demo": "",
-      "privateNote": {
-        "vi": "Dự án thực tập (TDT JSC) — chỉ công khai tên, công nghệ, nghiệp vụ tổng quan.",
-        "en": "Internship project (TDT JSC) — only name, stack and high-level domain shared."
       }
     },
     {
@@ -1526,9 +1218,7 @@
       "status": "learning",
       "source": "https://github.com/hatrongvu13/java-engineering-patterns",
       "usedBy": [
-        "spring-fetcher-pipeline",
-        "spring-grpc-service-lab",
-        "spring-graphql-query-hub"
+        "spring-grpc-service-lab"
       ]
     }
   ],
@@ -1577,73 +1267,73 @@
     {
       "year": "Completed",
       "title": {
-        "vi": "Nền tảng Java Backend sẵn sàng cho production",
-        "en": "Production-ready Java Backend Foundation"
+        "vi": "Nền tảng Java Backend",
+        "en": "Java Backend Foundation"
       },
       "description": {
-        "vi": "API, security, persistence, integration, logging và xử lý lỗi.",
-        "en": "APIs, security, persistence, integration, logging, and error handling."
+        "vi": "API, bảo mật, dữ liệu, tích hợp hệ thống và xử lý lỗi, trong môi trường ngân hàng.",
+        "en": "APIs, security, data, system integration and error handling in a banking setting."
       },
       "status": "completed",
       "topics": [
         "Spring Boot",
         "Security",
-        "Database",
+        "Oracle",
         "Integration"
       ]
     },
     {
-      "year": "Current",
+      "year": "2026",
       "title": {
-        "vi": "Giao tiếp dịch vụ và xử lý bất đồng bộ",
-        "en": "Service Communication and Async Processing"
+        "vi": "Giao tiếp dịch vụ và độ tin cậy",
+        "en": "Service Communication and Reliability"
       },
       "description": {
-        "vi": "Hoàn thiện gRPC, GraphQL, async fetcher, retry, idempotency và observability.",
-        "en": "Advancing gRPC, GraphQL, async fetchers, retries, idempotency, and observability."
+        "vi": "gRPC, GraphQL, bất đồng bộ, retry, idempotency. Dùng trợ lý AI hằng ngày để viết và rà code.",
+        "en": "gRPC, GraphQL, async, retry, idempotency. Daily use of AI assistants to write and review code."
       },
       "status": "learning",
       "topics": [
         "gRPC",
-        "GraphQL",
-        "CompletableFuture",
-        "Resilience"
+        "Async",
+        "Resilience",
+        "AI Assistants"
       ]
     },
     {
-      "year": "Next",
+      "year": "2027",
       "title": {
-        "vi": "Làm chủ thiết kế hệ thống",
-        "en": "System Design Ownership"
+        "vi": "Kỹ sư phần mềm có AI hỗ trợ",
+        "en": "AI-assisted Software Engineer"
       },
       "description": {
-        "vi": "Xây dựng case study có ADR, capacity planning, threat modeling và phân tích đánh đổi.",
-        "en": "Produce case studies with ADRs, capacity planning, threat modeling, and trade-off analysis."
+        "vi": "Gọi LLM từ Java và Spring, RAG trên tài liệu, structured output, đánh giá kết quả. Làm một dự án nguồn mở nhỏ để chứng minh.",
+        "en": "Call LLMs from Java and Spring, RAG over documents, structured output, result evaluation. Ship one small open-source project as proof."
       },
       "status": "planned",
       "topics": [
-        "ADR",
-        "Scalability",
-        "Security",
-        "Trade-offs"
+        "Spring AI",
+        "RAG",
+        "Evaluation",
+        "Open Source"
       ]
     },
     {
-      "year": "Planned",
+      "year": "2028+",
       "title": {
-        "vi": "Dẫn dắt kỹ thuật và sản phẩm cá nhân",
-        "en": "Technical Leadership and Product Delivery"
+        "vi": "Kỹ sư AI",
+        "en": "AI Engineer"
       },
       "description": {
-        "vi": "Hoàn thiện dự án nguồn mở, tài liệu kiến trúc, mentoring và quy trình chất lượng.",
-        "en": "Deliver open-source projects, architecture documentation, mentoring, and quality practices."
+        "vi": "Python, nền tảng ML, agent, MLOps và phục vụ mô hình trong production.",
+        "en": "Python, ML fundamentals, agents, MLOps and model serving in production."
       },
       "status": "planned",
       "topics": [
-        "Mentoring",
-        "Architecture Review",
-        "Open Source",
-        "Delivery"
+        "Python",
+        "ML",
+        "Agents",
+        "MLOps"
       ]
     }
   ],
@@ -1673,7 +1363,7 @@
         "en": "System Design"
       },
       "description": {
-        "vi": "Workflow, xử lý bất đồng bộ, resilience và thiết kế pipeline.",
+        "vi": "Workflow, bất đồng bộ, resilience và thiết kế pipeline.",
         "en": "Workflows, asynchronous processing, resilience, and pipeline design."
       },
       "value": 72,
@@ -1695,16 +1385,29 @@
     },
     {
       "name": {
-        "vi": "Lãnh đạo kỹ thuật",
-        "en": "Technical Leadership"
+        "vi": "Tích hợp AI vào phần mềm",
+        "en": "AI Integration"
       },
       "description": {
-        "vi": "Code review, tiêu chuẩn kỹ thuật, mentoring và ra quyết định kiến trúc.",
-        "en": "Code reviews, engineering standards, mentoring, and architecture decisions."
+        "vi": "Đang học: LLM API, RAG, embeddings. Chưa có dự án production.",
+        "en": "Learning: LLM APIs, RAG, embeddings. No production project yet."
       },
-      "value": 55,
+      "value": 15,
       "target": 100,
       "status": "learning"
+    },
+    {
+      "name": {
+        "vi": "Kỹ thuật AI và ML",
+        "en": "AI and ML Engineering"
+      },
+      "description": {
+        "vi": "Mới bắt đầu: Python và nền tảng ML.",
+        "en": "Just starting: Python and ML fundamentals."
+      },
+      "value": 5,
+      "target": 100,
+      "status": "planned"
     }
   ],
   "knowledge": [
@@ -1757,7 +1460,7 @@
     ]
   },
   "community": {
-    "enabled": true,
+    "enabled": false,
     "title": {
       "vi": "Cảm ơn cộng đồng",
       "en": "Community Support"
@@ -1778,17 +1481,15 @@
   },
   "projectCategories": [
     {
-      "key": "demo",
+      "key": "company",
       "title": {
-        "vi": "Demo & Nghiên cứu công nghệ",
-        "en": "Demos & Tech Exploration"
+        "vi": "Dự án doanh nghiệp",
+        "en": "Enterprise Projects"
       },
       "subtitle": {
-        "vi": "Dự án minh hoạ, review và áp dụng công nghệ — mã nguồn công khai.",
-        "en": "Showcase, review and tech-application projects — public source."
-      },
-      "collapsible": true,
-      "previewCount": 2
+        "vi": "Nghiệp vụ ngân hàng — chỉ công khai tên, công nghệ và nghiệp vụ tổng quan.",
+        "en": "Banking domain — only name, stack and high-level domain shared."
+      }
     },
     {
       "key": "product",
@@ -1802,15 +1503,17 @@
       }
     },
     {
-      "key": "company",
+      "key": "demo",
       "title": {
-        "vi": "Dự án doanh nghiệp",
-        "en": "Enterprise Projects"
+        "vi": "Demo & Nghiên cứu công nghệ",
+        "en": "Demos & Tech Exploration"
       },
       "subtitle": {
-        "vi": "Nghiệp vụ ngân hàng — chỉ công khai tên, công nghệ và nghiệp vụ tổng quan.",
-        "en": "Banking domain — only name, stack and high-level domain shared."
-      }
+        "vi": "Dự án minh hoạ, review và áp dụng công nghệ — mã nguồn công khai.",
+        "en": "Showcase, review and tech-application projects — public source."
+      },
+      "collapsible": true,
+      "previewCount": 2
     },
     {
       "key": "planned",

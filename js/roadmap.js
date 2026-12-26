@@ -50,6 +50,18 @@ const CAREER_MATRIX = [
     },
 
     {
+        name: "AI Integration (LLM, RAG)",
+        current: 15,
+        target: 100
+    },
+
+    {
+        name: "AI/ML Engineering",
+        current: 5,
+        target: 100
+    },
+
+    {
         name: "Leadership",
         current: 40,
         target: 100

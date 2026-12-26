@@ -1598,3 +1598,10 @@ dialog[open] {
         width: 100%;
     }
 }
+
+/* Recruiter quick facts */
+.quick-facts { margin: 16px 0; display: grid; gap: 8px; text-align: left; }
+.quick-facts div { display: grid; grid-template-columns: 92px 1fr; gap: 8px; font-size: 0.9rem; }
+.quick-facts dt { opacity: 0.7; }
+.quick-facts dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.quick-facts a { color: inherit; }
